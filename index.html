@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>معرفی امیر علی</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --red:#e03636;
+      --yellow:#ffdd57;
+      --bg:#1b1b1b;
+      --card:#1f1f1f;
+      --glass: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(160deg,var(--bg) 0%, #2b0b0b 50%, #1f0000 100%);
+      color:#fff;
+      -webkit-font-smoothing:antialiased;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:16px;
+      padding:24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:20px;
+      align-items:start;
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+
+    /* پروفایل */
+    .profile{
+      background: linear-gradient(180deg,var(--card), rgba(0,0,0,0.6));
+      padding:20px;
+      border-radius:12px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    .avatar{
+      width:140px;height:140px;border-radius:50%;display:inline-grid;place-items:center;background:linear-gradient(180deg,var(--red),#a80000);box-shadow:0 8px 20px rgba(0,0,0,0.6);border:6px solid rgba(255,255,255,0.03);
+    }
+    .avatar svg{width:86px;height:86px}
+    h1{margin:14px 0 6px;font-size:22px}
+    .tag{display:inline-block;background:var(--yellow);color:#000;padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    .info{color:rgba(255,255,255,0.85);font-size:15px;line-height:1.6;text-align:right}
+    .badge{display:inline-flex;gap:8px;align-items:center;margin-top:12px}
+    .badge span{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px}
+
+    /* بخش اصلی */
+    .main{
+      padding:18px 20px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.35));border-radius:12px;min-height:250px;
+    }
+    .section-title{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .section-title h2{margin:0;font-size:18px}
+    p.lead{margin-top:6px;color:rgba(255,255,255,0.9)}
+
+    .actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--red),#b71c1c);border:none;color:white;cursor:pointer;font-weight:700;box-shadow:0 8px 18px rgba(176,0,0,0.18)}
+    .btn.secondary{background:linear-gradient(90deg,var(--yellow),#ffcc33);color:#000}
+
+    .mc-card{margin-top:14px;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.2));border:1px solid rgba(255,255,255,0.03)}
+    .mc-card p{margin:0}
+
+    /* responsive */
+    @media (max-width:780px){
+      .container{grid-template-columns:1fr;}
+      .avatar{width:120px;height:120px}
+    }
+
+    footer{margin-top:18px;text-align:center;color:rgba(255,255,255,0.45);font-size:13px}
+
+  </style>
+</head>
+<body>
+  <div class="container" role="region" aria-label="معرفی امیر علی">
+    <aside class="profile">
+      <div class="avatar" aria-hidden="true">
+        <!-- simple glasses avatar -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#fff" stroke-width="1.8">
+          <circle cx="20" cy="28" r="10" fill="rgba(0,0,0,0.12)"/>
+          <circle cx="44" cy="28" r="10" fill="rgba(0,0,0,0.12)"/>
+          <rect x="25" y="26" width="14" height="4" rx="2" fill="rgba(0,0,0,0.12)"/>
+          <path d="M10 30 C14 36, 26 36, 30 30" stroke="#fff" stroke-width="1.6" fill="transparent"/>
+          <path d="M54 30 C50 36, 38 36, 34 30" stroke="#fff" stroke-width="1.6" fill="transparent"/>
+        </svg>
+      </div>
+
+      <h1>امیر علی</h1>
+      <div class="tag">۱۲ ساله</div>
+
+      <div class="info">
+        <p>عینکی هستم و خیلی دوست دارم بازی ماینکرفت رو انجام بدم. رنگ‌های مورد علاقه‌ام قرمز و زرد هستن.</p>
+        <div class="badge">
+          <span>🎮 ماینکرفت باز</span>
+          <span>👓 عینکی</span>
+          <span>❤️ قرمز</span>
+        </div>
+      </div>
+
+      <footer>این صفحه برای معرفی ساده و شیک طراحی شده.</footer>
+    </aside>
+
+    <main class="main">
+      <div class="section-title">
+        <h2>سلام! من امیر علی هستم</h2>
+      </div>
+      <p class="lead">خوش اومدی به صفحه‌ی من. اینجا می‌تونی چیزهایی درباره‌ی من، کارهایی که دوست دارم و بازی‌هایی که انجام می‌دم ببینی. اگر می‌خوای می‌تونم لینک کانال ماینکرفت، عکس یا اطلاعات بیشتری اضافه کنم.</p>
+
+      <div class="mc-card" aria-live="polite">
+        <h3 style="margin:0 0 8px 0">درباره‌ی ماینکرفت</h3>
+        <p>ماینکرفت یکی از بازی‌های مورد علاقه‌مه — از ساخت و ساز و کاوش دنیاها خیلی لذت می‌برم. اگه دوست داشتی می‌تونم بخش گالری، لیست بهترین مودها یا نکات بازی رو هم اضافه کنم.</p>
+      </div>
+
+      <div class="actions">
+        <button class="btn" onclick="alert('سلام امیر علی!')">ارسال پیام</button>
+        <button class="btn secondary" onclick="document.body.requestFullscreen().catch(()=>{})">نمایش تمام صفحه</button>
+      </div>
+
+      <footer style="margin-top:22px">دوست داری عکس پروفایلت رو بذارم یا یک بخش لینک برای شبکه‌ها اضافه کنم؟</footer>
+    </main>
+  </div>
+
+  <script>
+    // small accessibility tweak: announce color theme
+    (function(){
+      const theme = 'قرمز و زرد';
+      const region = document.querySelector('[aria-label]');
+      if(region){ region.setAttribute('aria-description', 'تم رنگی: '+theme); }
+    })();
+  </script>
+</body>
+</html>
